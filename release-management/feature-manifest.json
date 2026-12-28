@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "mode": "SIMULATION",
+  "features": [
+    {
+      "feature_key": "feature_abc",
+      "description": "Dummy Feature ABC for selective-release testing",
+      "introduced_by_source_commit": null,
+      "default_enabled": false
+    },
+    {
+      "feature_key": "feature_xyz",
+      "description": "Dummy Feature XYZ for selective-release testing",
+      "introduced_by_source_commit": null,
+      "default_enabled": false
+    }
+  ]
+}

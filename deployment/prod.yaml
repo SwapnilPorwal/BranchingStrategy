@@ -1,0 +1,20 @@
+# SIMULATION ONLY — illustrative values; no real cluster is targeted.
+environment: PRODUCTION
+simulation: true
+
+image:
+  repository: registry.example.invalid/aavacations
+  tag: "demo-baseline"
+  digest: "sha256:SIMULATED_PROD_DIGEST_NOT_A_REAL_IMAGE"
+
+resources:
+  replicas: 6
+  cpu: "4"
+  memory: "8Gi"
+
+deployment:
+  namespace: aav-prod-simulated
+
+features:
+  feature_abc: false
+  feature_xyz: false

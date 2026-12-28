@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "repository": "SwapnilPorwal/BranchingStrategy",
+  "mode": "SIMULATION",
+  "events": [],
+  "state": {
+    "last_attempted_stage_deployment_id": null,
+    "last_successful_stage_deployment_id": null,
+    "last_attempted_production_deployment_id": null,
+    "last_successful_production_deployment_id": null
+  },
+  "notes": [
+    "Initial empty ledger; workflow-generated events will be appended in later phases.",
+    "All artifact digests in simulation mode must be clearly marked as dummy values."
+  ]
+}
